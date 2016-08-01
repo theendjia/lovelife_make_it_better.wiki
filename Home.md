@@ -26,3 +26,6 @@ Welcome to the lovelife_make_it_better wiki!
 链接：https://www.zhihu.com/question/19594033/answer/15112556
 来源：知乎
 著作权归作者所有，转载请联系作者获得授权。
+
+
+怎样搭建一个自有域名的 WordPress 博客？
